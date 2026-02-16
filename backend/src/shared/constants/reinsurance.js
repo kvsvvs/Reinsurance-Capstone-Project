@@ -1,0 +1,48 @@
+// src/shared/constants/reinsurance.js
+"use strict";
+
+const TREATY_TYPE = Object.freeze({
+  QUOTA_SHARE: "QUOTA_SHARE",
+  SURPLUS: "SURPLUS",
+});
+
+const TREATY_TYPE_VALUES = Object.freeze(Object.values(TREATY_TYPE));
+
+const TREATY_STATUS = Object.freeze({
+  ACTIVE: "ACTIVE",
+  EXPIRED: "EXPIRED",
+  INACTIVE: "INACTIVE",
+});
+
+const TREATY_STATUS_VALUES = Object.freeze(Object.values(TREATY_STATUS));
+
+/**
+ * Allocation validation codes (useful for AllocationValidation UI).
+ */
+const ALLOCATION_VALIDATION = Object.freeze({
+  NO_APPLICABLE_TREATY: "NO_APPLICABLE_TREATY",
+  TREATY_EXPIRED: "TREATY_EXPIRED",
+  LOB_NOT_COVERED: "LOB_NOT_COVERED",
+  TREATY_LIMIT_EXCEEDED: "TREATY_LIMIT_EXCEEDED",
+  RETENTION_INVALID: "RETENTION_INVALID",
+  SHARE_SUM_EXCEEDS_100: "SHARE_SUM_EXCEEDS_100",
+  NEGATIVE_ALLOCATION: "NEGATIVE_ALLOCATION",
+});
+
+const DEMO_THRESHOLD_SUM_INSURED = Object.freeze({
+  INR_50_LAKH: 5_000_000,
+});
+
+const CURRENCY = Object.freeze({
+  INR: "INR",
+});
+
+module.exports = {
+  TREATY_TYPE,
+  TREATY_TYPE_VALUES,
+  TREATY_STATUS,
+  TREATY_STATUS_VALUES,
+  ALLOCATION_VALIDATION,
+  DEMO_THRESHOLD_SUM_INSURED,
+  CURRENCY,
+};

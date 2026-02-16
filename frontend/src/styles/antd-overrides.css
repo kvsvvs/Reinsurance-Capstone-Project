@@ -1,0 +1,136 @@
+/* src/styles/antd-overrides.css */
+/* ==========================================
+   Ant Design overrides (enterprise polish)
+   Keep overrides minimal and token-friendly.
+   ========================================== */
+
+:root {
+  --ant-border: rgba(0, 0, 0, 0.06);
+}
+
+/* Layout */
+.ant-layout {
+  background: transparent;
+}
+
+/* Cards */
+.ant-card {
+  border-radius: 12px !important;
+}
+
+.ant-card-bordered {
+  border-color: var(--ant-border) !important;
+}
+
+/* Table */
+.ant-table-wrapper .ant-table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.ant-table-wrapper .ant-table-thead > tr > th {
+  background: rgba(0, 0, 0, 0.02) !important;
+  border-bottom: 1px solid var(--ant-border) !important;
+  font-weight: 700;
+}
+
+.ant-table-wrapper .ant-table-tbody > tr > td {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04) !important;
+}
+
+.ant-table-wrapper .ant-table-tbody > tr:hover > td {
+  background: rgba(22, 119, 255, 0.04) !important;
+}
+
+/* Buttons */
+.ant-btn {
+  border-radius: 10px !important;
+  font-weight: 600;
+}
+
+.ant-btn-default {
+  border-color: var(--ant-border) !important;
+}
+
+/* Inputs */
+.ant-input,
+.ant-input-affix-wrapper,
+.ant-select-selector,
+.ant-picker {
+  border-radius: 10px !important;
+  border-color: var(--ant-border) !important;
+}
+
+.ant-input:focus,
+.ant-input-affix-wrapper-focused,
+.ant-select-focused .ant-select-selector,
+.ant-picker-focused {
+  box-shadow: 0 0 0 3px rgba(22, 119, 255, 0.12) !important;
+  border-color: rgba(22, 119, 255, 0.55) !important;
+}
+
+/* Menu */
+.ant-menu {
+  border-inline-end: none !important;
+}
+
+.ant-menu-item,
+.ant-menu-submenu-title {
+  border-radius: 10px !important;
+  margin: 4px 8px !important;
+  width: calc(100% - 16px) !important;
+}
+
+.ant-menu-item-selected {
+  background: rgba(22, 119, 255, 0.1) !important;
+  font-weight: 700;
+}
+
+/* Tags */
+.ant-tag {
+  border-radius: 999px !important;
+  padding: 2px 10px !important;
+}
+
+/* Modal / Drawer */
+.ant-modal-content,
+.ant-drawer-content {
+  border-radius: 14px !important;
+}
+
+.ant-drawer-header {
+  border-bottom: 1px solid var(--ant-border) !important;
+}
+
+.ant-modal-header {
+  border-bottom: 1px solid var(--ant-border) !important;
+}
+
+/* Result */
+.ant-result {
+  padding: 24px 0 !important;
+}
+
+/* Alert */
+.ant-alert {
+  border-radius: 12px !important;
+  border-color: var(--ant-border) !important;
+}
+
+/* Descriptions */
+.ant-descriptions-bordered .ant-descriptions-item-label,
+.ant-descriptions-bordered .ant-descriptions-item-content {
+  border-color: var(--ant-border) !important;
+}
+
+/* Dropdown */
+.ant-dropdown-menu {
+  border-radius: 12px !important;
+  border: 1px solid var(--ant-border) !important;
+  box-shadow: 0 18px 40px rgba(2, 6, 23, 0.1) !important;
+}
+
+/* Better clickable cursor for links in typography */
+.ant-typography a {
+  font-weight: 600;
+}
